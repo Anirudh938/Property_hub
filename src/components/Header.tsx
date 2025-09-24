@@ -41,13 +41,13 @@ const Header = () => {
                     </Nav.Link>
 
                     <Nav.Link
-                        onClick={() => navigate('/add')}
+                        onClick={() => navigate('/newProperty')}
                         className={`px-4 py-2 rounded fw-semibold d-flex align-items-center ${
-                            currentPath === '/add' ? 'bg-light text-primary' : 'text-white'
+                            currentPath === '/newProperty' ? 'bg-light text-primary' : 'text-white'
                         }`}
                         style={{
-                            backgroundColor: currentPath === '/add' ? '#fff' : 'rgba(255, 255, 255, 0.1)',
-                            color: currentPath === '/add' ? '#007bff' : '#fff',
+                            backgroundColor: currentPath === '/newProperty' ? '#fff' : 'rgba(255, 255, 255, 0.1)',
+                            color: currentPath === '/newProperty' ? '#007bff' : '#fff',
                             transition: 'all 0.3s ease',
                             textDecoration: 'none',
                             cursor: 'pointer'

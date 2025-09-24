@@ -16,7 +16,7 @@ export default function App() {
                         <Route path="/" element={<PropertyListing />} />
                         <Route path="/properties" element={<PropertyListing />} />
                         <Route path="/property/:id" element={<PropertyDetails />} />
-                        <Route path="/add" element={<AddPropertyForm />} />
+                        <Route path="/newProperty" element={<AddPropertyForm />} />
                     </Routes>
                 </main>
             </div>
